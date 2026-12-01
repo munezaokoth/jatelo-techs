@@ -1,0 +1,91 @@
+# Jatelo Technologies
+
+> Jatelo Technologies is a software development company that designs, builds, launches and operates web platforms, mobile apps and SaaS products for African markets — from first sketch to a live, paying product, with design, code, mobile money, hosting and support all under one roof. Founded June 2025 by Evans Okoth Onyango (Founder & Group Managing Director).
+
+- Website: https://jatelo-techs.com
+- Email: info@jatelo-techs.com
+- Phone / WhatsApp: +254 724 090 067
+- Markets: Kenya, Tanzania, Uganda, Rwanda, Burundi, and clients outside Africa (including the United States)
+- Payments expertise: M-Pesa Daraja (STK Push, callbacks), Airtel Money, pawaPay, Stripe, Clover
+- Services: custom web platforms, mobile apps (Android/iOS), marketplaces, booking and management systems, SaaS, payment integration, cloud hosting and support
+
+## Flagship platforms
+- **iFIX-AUTOTECH** (https://www.ifixautotech.com): Workshop repair manual + management system. 137 manufacturers, 1,279 models, 871 diagnostic codes — online subscription and fully offline builds in one.
+- **ServiceHub Kenya** (https://www.servicehub.co.ke): On-demand services marketplace covering all 5 East African countries, with escrow-style completion, card and M-Pesa callback-driven payouts.
+- **ViewTube** (https://www.viewtube.co.ke): Creator video platform built for African audiences — uploads, live streaming, and mobile-money-native monetisation.
+- **WasongahAI** (https://www.wasongah-ai.co.ke): Credit-metered AI workspace — chat, writing, code, image and idea tools behind one prepaid balance.
+- **Dutto Homes** (https://www.dutto-homes.co.ke): Short-stay marketplace for verified BnBs, villas and apartments — bookable and payable in-platform across Kenya.
+- **mapenziTELE** (https://www.mapenzitele.co.ke): Location-aware social connections platform — a one-time KES 200 unlock instead of a recurring subscription.
+- **Bloom Digital** (https://www.bloomdigital.co.ke): Personalised, interactive flower-garden greetings — a living message built in five guided steps.
+- **ECU Repair Academy** (https://www.learnadvancedvehicleelectricals-electronics.com): Master Certification course in Automotive Electronics & ECU Engineering — an interactive, module-based curriculum on ECU diagnostics and repair.
+- **Arrangement** (https://www.arrangementdates.com): A discreet, ID-verified connections platform for consenting adults, built around member privacy and account safety from signup onward.
+- **Kwema Ride** (https://www.kwemaride.com): Ride-hailing for Tanzania across cars, bajaji and bodaboda — rider and driver apps, live dispatch and web admin. Swahili by default, LATRA compliant, paid in TZS through local mobile money.
+- **Kwai PM Kwai Travel & Tours** (https://www.kwaipmkwaitravelandtours.com): Public booking site and staff management system in one deployment — enquiries, bookings, invoicing, fleet and guest messaging for inbound Tanzania safaris, Zanzibar and cross-border East Africa itineraries.
+- **Relay** (https://www.relaymessaging.net): Private, end-to-end encrypted messaging and calling — chats, status, groups, meetings, private calls and in-chat mobile money across East Africa, on phone, desktop and web.
+- **Kwema Ride Kenya, Uganda & Rwanda**: The Kwema Ride platform rolled out country by country — each market with its own brand, deployment, local vehicle types and local mobile money.
+- **MagariSOKO Tanzania**: Multi-vendor automotive marketplace for Tanzania — cars, spare parts and auto services from private sellers, dealers, importers and service providers.
+- **CarMarket Kenya**: The Kenyan automotive marketplace — its own product, deployment and visual identity, built for buyers, sellers and dealers in Kenya.
+- **Jatelo Fleet Solutions**: Multi-tenant fleet management for Kenya, Tanzania, Uganda and Rwanda — live GPS tracking, maintenance, fuel, drivers, routing, geofencing and analytics.
+- **Jatelo Connect**: East African connectivity — Starlink-backed hotspot internet with partner-operated sites, plus traveller eSIMs with unlimited data.
+
+## Wider portfolio
+- **VoltaBet**: Full-cycle sports betting SPA — live odds, wallet, bet placement, automated settlement.
+- **ElimuKenya OS**: School management OS built around Kenya's Competency-Based Curriculum for public schools.
+- **MedRoute Kenya**: OCR-read prescriptions, matched to a pharmacy, paid by mobile money, delivered.
+- **NyumbaHub**: Property marketplace across Nairobi, Mombasa and Kisumu.
+- **SinemaHub**: Licensed East African film streaming — revenue-share with filmmakers, not an unlicensed catalogue.
+- **LegalDraft AI**: Jurisdiction-aware contract generator, drafted against the rules of the jurisdiction selected.
+- **SwiftSacco**: Salary advance and SACCO lending — member accounts, advances, repayment.
+- **ConnectHub**: Full-stack social platform — profiles, feeds, Google and email sign-in.
+- **Wasongah Player**: Cross-platform media player — Debian package, AppImage and Android APK.
+- **CodeSphere**: One learning platform in three modes: drag-and-drop blocks for under-12s, a project editor for teenagers, engineering tracks for working developers. Code runs sandboxed in the browser.
+- **Code Yangu**: Coding and AI outreach for schoolchildren and teenagers, run in partnership with the Agricultural Society of Kenya, Kisumu Branch. Works offline at the stand, online afterwards.
+- **Wasongah Share**: Fast local file transfer between phones, laptops and desktops — over shared Wi-Fi, or over a phone hotspot where there is no router at all. Nothing is uploaded and no bundle is spent.
+- **iFIX CalBench**: ECU calibration workbench — identify a control unit from its flash file, read and edit maps as heatmaps or 3D surfaces, compare two files, and load named definitions from an A2L. Runs entirely on the technician's own machine.
+- **Mercedes OBD-II Reference**: Fault code reference written in Mercedes XENTRY terminology, covering P, C, B and U codes across every major system — the build that grew into iFIX-AUTOTECH.
+
+## In pilot and development
+- **NyumbaDar**: Residential rentals and leasing for Dar es Salaam — a landlord portal for listings and pricing in TZS or USD, and tenant search with filters and viewing bookings.
+- **Workshop & Garage Management Platform**: Digital job cards and real-time job tracking for garages — built to be licensed to multiple workshops.
+- **EuroDiag Pro**: Offline repair assistant for BMW, Mercedes-Benz, Land Rover and the VW Group — fault codes, troubleshooting, known fixes and engine overhaul procedures. Web, Windows and Linux builds.
+- **Jarvis**: A voice-driven personal assistant with its own server, working online and offline.
+- **Wasongah Video Editor**: A free, fully offline professional video editor for Windows desktop.
+- **Wasongah Audio Studio**: Offline music recording studio — generate a beat, record vocals over it from the microphone, play an on-screen piano from the keyboard, and export the finished song.
+- **Jatelo Office**: An office suite — documents, PDF editing, spreadsheets, databases, presentations and publishing — as a web suite and desktop apps sharing one account.
+- **Jatelo Racing**: Arcade racing game with stunts, nitro, drifting, a career mode and multiplayer, for Android and Windows PC.
+
+## Client work and applied research
+- **Sir Petro Funeral Services**: A complete website for a Kisumu funeral services company — M-Pesa booking, WhatsApp contact, and a three-tier Last Respect Companion insurance plan.
+- **ServiceHub Dispatch Agents**: A four-agent autonomous dispatch system — triage, matching, review, dispatch — built for the Band of Agents Hackathon.
+- **Genda Ride Burundi**: A full ride-hailing platform for Burundi, built on the Kwema Ride architecture — rider and driver apps, live dispatch and web admin.
+- **Cash Money Cars Tanzania**: Dealer website and internal management system for a Sinza car dealer — one admin, staff accounts with role-based clearance, and an Android app for customers and staff.
+- **Fine Looks Hair & Beauty Store**: A hair and beauty e-commerce marketplace for a Garner, NC store — branded storefront, a 3D walk-through virtual store, and Clover and Stripe payments.
+- **Hon. Jeff Ongoro Campaign Website**: Campaign website for the 2027 Karachuonyo Constituency race, with a ServiceHub jobs portal for residents of Karachuonyo and Homa Bay County.
+
+## Subsidiary
+- **Evoya Autodynamics**: specialist repair and servicing workshop for European, electric and hybrid vehicles.
+
+## FAQ
+### What does Jatelo Technologies do?
+Jatelo Technologies is a software development company that designs, builds, launches and operates digital platforms for African markets. We handle every layer in-house: product design, web and mobile apps, backend systems, mobile-money payments, hosting and ongoing support.
+
+### What kind of products has Jatelo Technologies built?
+Jatelo has built 45 projects across more than fourteen sectors, including ride-hailing (Kwema Ride), an on-demand services marketplace (ServiceHub), encrypted messaging (Relay), creator video (ViewTube), an AI workspace (WasongahAI), automotive repair and diagnostics software (iFIX-AUTOTECH), automotive marketplaces (MagariSOKO, CarMarket Kenya), fleet management, telecoms, property, education, health, fintech and legal tech.
+
+### Can Jatelo Technologies build my website, app or platform?
+Yes. We take client projects from first idea to a live, paying product: websites, e-commerce stores, mobile apps for Android and iOS, marketplaces, booking systems, management systems and SaaS platforms. Recent client work includes a ride-hailing platform for Burundi, a car dealer system in Tanzania and a beauty e-commerce store in the United States.
+
+### Which payment methods can Jatelo integrate?
+Mobile money is built in from day one: M-Pesa (Safaricom Daraja STK Push and callbacks), Airtel Money, Tanzanian and regional mobile money through partners such as pawaPay, plus card payments through Stripe and Clover.
+
+### Which countries does Jatelo Technologies work in?
+Jatelo builds for clients and users across East Africa — Kenya, Tanzania, Uganda, Rwanda and Burundi — and also delivers projects for clients outside Africa, including the United States.
+
+### Does Jatelo provide hosting and support after launch?
+Yes. Every product can be delivered with deployment, cloud hosting, domain and SSL setup, monitoring, security updates and ongoing feature development, so the platform keeps running after launch.
+
+### How do I start a project with Jatelo Technologies?
+Send a message on WhatsApp to +254 724 090 067 or email info@jatelo-techs.com with a short description of your idea. We reply with questions, a proposed scope, a timeline and a quote.
+
+### Who founded Jatelo Technologies?
+Jatelo Technologies was founded in June 2025 by Evans Okoth Onyango, its Founder and Group Managing Director, who leads product architecture, engineering and delivery across the group's platforms.
