@@ -531,6 +531,24 @@ footer h2 .gold{background:linear-gradient(100deg,var(--gold),var(--gold-bright)
   .reveal{filter:none !important;}
   .cursor-light,.cursor-dot{display:none;}
 }
+
+/* ===== J-CORE HUD inside hero chip ===== */
+.jcore text{font-family:var(--mono);}
+.code-rain text{font-size:4.6px;fill:#e8c483;opacity:.78;letter-spacing:.2px;}
+.code-rain text:nth-child(3n){fill:#6fdcff;opacity:.9;}
+.code-rain text:nth-child(7n){fill:#9df0b4;}
+.hud-ring{fill:none;stroke:#6fdcff;}
+.hud-ticks{stroke-width:2.2;stroke-dasharray:1 4.2;opacity:.55;}
+.hud-arcs{stroke-width:1.4;stroke-dasharray:38 12 6 12 22 14;opacity:.8;filter:drop-shadow(0 0 3px #6fdcff);}
+.hud-txt{font-size:5.2px;fill:#6fdcff;letter-spacing:.6px;opacity:.85;}
+.hud-live{fill:#e8c483;}
+.hud-blink{animation:hud-blink 1s steps(2) infinite;}
+@keyframes hud-blink{50%{opacity:0;}}
+.hud-wave{fill:none;stroke:#6fdcff;stroke-width:1;opacity:.9;filter:drop-shadow(0 0 2px #6fdcff);}
+.hud-sweep{fill:#6fdcff;opacity:.13;}
+.hud-prompt{font-size:5px;fill:#9df0b4;}
+.hud-bezel{fill:none;stroke:#6fdcff;stroke-width:.8;opacity:.6;}
+@media (prefers-reduced-motion: reduce){.hud-blink{animation:none;}}
 </style>
 </head>
 <body>
@@ -718,6 +736,42 @@ footer h2 .gold{background:linear-gradient(100deg,var(--gold),var(--gold-bright)
       <rect class="chip-die" x="555" y="145" width="130" height="130" rx="10" />
       <rect class="chip-die-inner" x="567" y="157" width="106" height="106" />
       <rect class="chip-core" x="588" y="178" width="64" height="64" rx="3" />
+
+      <!-- ===== J-CORE: Jarvis-style HUD inside the chip ===== -->
+      <defs>
+        <clipPath id="coreClip"><rect x="588" y="178" width="64" height="64" rx="3"/></clipPath>
+        <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fdcff" stop-opacity="0"/><stop offset=".85" stop-color="#6fdcff" stop-opacity=".35"/><stop offset="1" stop-color="#e8f9ff" stop-opacity=".9"/></linearGradient>
+        <radialGradient id="coreGlow"><stop offset="0" stop-color="#6fdcff" stop-opacity=".35"/><stop offset="1" stop-color="#6fdcff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g class="jcore">
+        <circle cx="620" cy="210" r="52" fill="url(#coreGlow)"/>
+        <!-- outer tick ring -->
+        <g><circle cx="620" cy="210" r="50" class="hud-ring hud-ticks"/><animateTransform attributeName="transform" type="rotate" from="0 620 210" to="360 620 210" dur="24s" repeatCount="indefinite"/></g>
+        <!-- segmented arc ring, counter-rotating -->
+        <g><circle cx="620" cy="210" r="47" class="hud-ring hud-arcs"/><animateTransform attributeName="transform" type="rotate" from="360 620 210" to="0 620 210" dur="11s" repeatCount="indefinite"/></g>
+        <!-- corner readouts -->
+        <text class="hud-txt" x="570" y="163.5">J.A.R.V.I.S</text>
+        <text class="hud-txt" x="670" y="163.5" text-anchor="end">v4.7</text>
+        <text class="hud-txt" x="571" y="259">CPU <tspan class="hud-live">98%</tspan></text>
+        <text class="hud-txt" x="669" y="259" text-anchor="end"><tspan class="hud-blink">●</tspan> ONLINE</text>
+        <!-- the screen -->
+        <rect x="588" y="178" width="64" height="64" rx="3" fill="#050d1c" opacity=".9"/>
+        <g clip-path="url(#coreClip)">
+          <g class="code-rain"><text x="592" y="184.0">0x4D3C CMP R1</text><text x="592" y="190.4">0x3031 LEA R1</text><text x="592" y="196.8">>> SYNC 100%</text><text x="592" y="203.2">0xDE06 CMP R2</text><text x="592" y="209.6">0xD95A MOV R3</text><text x="592" y="216.0">>> TLS 1.3</text><text x="592" y="222.4">1F CB 19 71</text><text x="592" y="228.8">0x442F PUSH R13</text><text x="592" y="235.2">0x3C4F RET R9</text><text x="592" y="241.6">5C 34 60 BE</text><text x="592" y="248.0">0x2025 RET R1</text><text x="592" y="254.4">FE DA A0 EE</text><text x="592" y="260.8">E8 B9 99 7F</text><text x="592" y="267.2">001111100101</text><text x="592" y="273.6">0xFA59 CMP R1</text><text x="592" y="280.0">>> AUTH OK</text><text x="592" y="286.4">111110011001</text><text x="592" y="292.8">E4 91 C5 B1</text><text x="592" y="299.2">0xEC63 LEA R5</text><text x="592" y="305.6">FC 1E 6F 93</text><text x="592" y="312.0">0x7EC7 CMP R12</text><text x="592" y="318.4">>> M-PESA OK</text><text x="592" y="324.8">0x4D3C CMP R1</text><text x="592" y="331.2">0x3031 LEA R1</text><text x="592" y="337.6">>> SYNC 100%</text><text x="592" y="344.0">0xDE06 CMP R2</text><text x="592" y="350.4">0xD95A MOV R3</text><text x="592" y="356.8">>> TLS 1.3</text><text x="592" y="363.2">1F CB 19 71</text><text x="592" y="369.6">0x442F PUSH R13</text><text x="592" y="376.0">0x3C4F RET R9</text><text x="592" y="382.4">5C 34 60 BE</text><text x="592" y="388.8">0x2025 RET R1</text><text x="592" y="395.2">FE DA A0 EE</text><text x="592" y="401.6">E8 B9 99 7F</text><text x="592" y="408.0">001111100101</text><text x="592" y="414.4">0xFA59 CMP R1</text><text x="592" y="420.8">>> AUTH OK</text><text x="592" y="427.2">111110011001</text><text x="592" y="433.6">E4 91 C5 B1</text><text x="592" y="440.0">0xEC63 LEA R5</text><text x="592" y="446.4">FC 1E 6F 93</text><text x="592" y="452.8">0x7EC7 CMP R12</text><text x="592" y="459.2">>> M-PESA OK</text><animateTransform attributeName="transform" type="translate" from="0 0" to="0 -140.8" dur="9s" repeatCount="indefinite"/></g>
+          <!-- waveform -->
+          <polyline class="hud-wave" points="588,226 596,226 600,218 604,233 608,214 612,229 616,222 620,226 626,226 630,212 634,238 638,220 642,226 652,226">
+            <animate attributeName="points" dur="1.6s" repeatCount="indefinite" values="588,226 596,226 600,218 604,233 608,214 612,229 616,222 620,226 626,226 630,212 634,238 638,220 642,226 652,226;588,226 596,224 600,230 604,216 608,236 612,220 616,229 620,224 626,228 630,236 634,214 638,231 642,223 652,226;588,226 596,226 600,218 604,233 608,214 612,229 616,222 620,226 626,226 630,212 634,238 638,220 642,226 652,226"/>
+          </polyline>
+          <!-- radar sweep -->
+          <g><path d="M620,210 L620,162 A48,48 0 0,1 654,176 Z" class="hud-sweep"/><animateTransform attributeName="transform" type="rotate" from="0 620 210" to="360 620 210" dur="4s" repeatCount="indefinite"/></g>
+          <!-- scan line -->
+          <rect x="588" y="170" width="64" height="10" fill="url(#scanGrad)"><animate attributeName="y" from="168" to="242" dur="2.6s" repeatCount="indefinite"/></rect>
+          <!-- prompt -->
+          <rect x="588" y="234" width="64" height="8" fill="#050d1c" opacity=".85"/>
+          <text class="hud-prompt" x="591" y="240.2">&gt; jatelo.init<tspan class="hud-blink">_</tspan></text>
+        </g>
+        <rect x="588" y="178" width="64" height="64" rx="3" class="hud-bezel"/>
+      </g>
 
       <circle class="chip-pulse" r="3"><animateMotion dur="2.8s" begin="-3.4s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#pin0"/></animateMotion></circle>
       <circle class="chip-pulse" r="3"><animateMotion dur="3.5s" begin="-3.7s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#pin1"/></animateMotion></circle>
@@ -1478,6 +1532,9 @@ document.querySelectorAll(".reveal-stagger").forEach(group => {
     chip.style.transform = `translateY(-50%) translate(${x * -26}px,${y * -18}px) rotateX(${y * 6}deg) rotateY(${x * -8}deg)`;
   });
 })();
+
+// Pause the chip HUD animations for reduced-motion visitors
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { const hs = document.querySelector(".cyber-bg svg"); if (hs && hs.pauseAnimations) hs.pauseAnimations(); }
 </script>
 
 </body>
