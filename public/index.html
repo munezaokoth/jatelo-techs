@@ -283,6 +283,8 @@ main{position:relative;z-index:1;}
 .rt{font-family:var(--mono);font-size:10.5px;background:rgba(255,255,255,0.06);color:var(--muted);padding:4px 10px;border-radius:999px;font-weight:600;letter-spacing:0.5px;}
 .live{font-size:10.5px;font-weight:700;color:#6fd88f;letter-spacing:0.5px;}
 .live::before{content:"● ";}
+.soon{font-size:10.5px;font-weight:700;color:#e6b85c;letter-spacing:0.5px;}
+.soon::before{content:"◐ ";}
 .flag-card h3{font-family:var(--serif);font-weight:500;font-size:21px;}
 .flag-card .domain{font-family:var(--mono);font-size:12px;}
 .flag-card .domain a{color:var(--gold-bright);text-decoration:none;border-bottom:1px dotted var(--gold-line);}
@@ -438,7 +440,6 @@ footer h2 .gold{color:var(--gold);font-style:italic;}
     <a href="#subsidiaries" data-nav>Subsidiaries</a>
     <a href="#engineering" data-nav>Engineering</a>
     <a href="#portfolio" data-nav>Portfolio</a>
-    <a href="#vacancies" data-nav>Vacancies</a>
     <a href="#contact" data-nav>Contact</a>
   </div>
 </nav>
@@ -571,12 +572,6 @@ footer h2 .gold{color:var(--gold);font-style:italic;}
         <div class="role">FOUNDER &amp; GROUP MANAGING DIRECTOR</div>
         <h3>Evans Okoth Onyango</h3>
         <p>Founded Jatelo Technologies and leads product architecture, engineering and delivery across every platform in the group.</p>
-        <div class="tags">
-          <span class="tag">Node.js / Express</span>
-          <span class="tag">Firebase</span>
-          <span class="tag">M-Pesa Daraja</span>
-          <span class="tag">Railway</span>
-        </div>
       </div>
     </div>
 
@@ -597,7 +592,7 @@ footer h2 .gold{color:var(--gold);font-style:italic;}
 
 <section id="flagships" class="section">
   <div class="section-eyebrow">FLAGSHIP PLATFORMS</div>
-  <h2 class="section-title reveal">Eleven routes. Eleven revenue models.</h2>
+  <h2 class="section-title reveal">Seventeen routes. Seventeen revenue models.</h2>
   <p class="section-sub reveal">Like the matatus that move Kenya, every flagship product runs a defined route — a specific sector, a specific way of making money, and a live destination.</p>
 
   <div class="grid reveal-stagger">
@@ -677,6 +672,43 @@ footer h2 .gold{color:var(--gold);font-style:italic;}
       <div class="domain"><a href="https://www.kwaipmkwaitravelandtours.com" target="_blank" rel="noopener">kwaipmkwaitravelandtours.com</a></div>
       <p>Public booking site and staff management system in one deployment — enquiries, bookings, invoicing, fleet and guest messaging for inbound Tanzania safaris, Zanzibar and cross-border East Africa itineraries.</p>
       <div class="flag-tags"><span class="flag-tag">Travel &amp; Tours</span><span class="flag-tag">Booking Commission</span></div>
+    </div>
+    <div class="flag-card">
+      <div class="flag-top"><span class="rt mono">RT · 12</span><span class="live">LIVE</span></div>
+      <h3>Relay</h3>
+      <div class="domain"><a href="https://www.relaymessaging.net" target="_blank" rel="noopener">www.relaymessaging.net</a></div>
+      <p>Private, end-to-end encrypted messaging and calling — chats, status, groups, meetings, private calls and in-chat mobile money across East Africa, on phone, desktop and web.</p>
+      <div class="flag-tags"><span class="flag-tag">Secure Messaging</span><span class="flag-tag">In-chat Payments</span></div>
+    </div>
+    <div class="flag-card">
+      <div class="flag-top"><span class="rt mono">RT · 13</span><span class="soon">ROLLING OUT</span></div>
+      <h3>Kwema Ride Kenya, Uganda &amp; Rwanda</h3>
+      <p>The Kwema Ride platform rolled out country by country — each market with its own brand, deployment, local vehicle types and local mobile money.</p>
+      <div class="flag-tags"><span class="flag-tag">Mobility</span><span class="flag-tag">Commission per trip</span></div>
+    </div>
+    <div class="flag-card">
+      <div class="flag-top"><span class="rt mono">RT · 14</span><span class="soon">ROLLING OUT</span></div>
+      <h3>MagariSOKO Tanzania</h3>
+      <p>Multi-vendor automotive marketplace for Tanzania — cars, spare parts and auto services from private sellers, dealers, importers and service providers.</p>
+      <div class="flag-tags"><span class="flag-tag">Automotive Marketplace</span><span class="flag-tag">Listings + Dealer Plans</span></div>
+    </div>
+    <div class="flag-card">
+      <div class="flag-top"><span class="rt mono">RT · 15</span><span class="soon">ROLLING OUT</span></div>
+      <h3>CarMarket Kenya</h3>
+      <p>The Kenyan automotive marketplace — its own product, deployment and visual identity, built for buyers, sellers and dealers in Kenya.</p>
+      <div class="flag-tags"><span class="flag-tag">Automotive Marketplace</span><span class="flag-tag">Listings + Dealer Plans</span></div>
+    </div>
+    <div class="flag-card">
+      <div class="flag-top"><span class="rt mono">RT · 16</span><span class="soon">ROLLING OUT</span></div>
+      <h3>Jatelo Fleet Solutions</h3>
+      <p>Multi-tenant fleet management for Kenya, Tanzania, Uganda and Rwanda — live GPS tracking, maintenance, fuel, drivers, routing, geofencing and analytics.</p>
+      <div class="flag-tags"><span class="flag-tag">Fleet &amp; Logistics</span><span class="flag-tag">SaaS Subscription</span></div>
+    </div>
+    <div class="flag-card">
+      <div class="flag-top"><span class="rt mono">RT · 17</span><span class="soon">ROLLING OUT</span></div>
+      <h3>Jatelo Connect</h3>
+      <p>East African connectivity — Starlink-backed hotspot internet with partner-operated sites, plus traveller eSIMs with unlimited data.</p>
+      <div class="flag-tags"><span class="flag-tag">Telecoms</span><span class="flag-tag">Data Plans + eSIMs</span></div>
     </div>
   </div>
 </section>
@@ -932,43 +964,6 @@ footer h2 .gold{color:var(--gold);font-style:italic;}
 
   <div class="grid reveal-stagger">
     <div class="portfolio-card">
-      <span class="sector-label">COMMUNICATION</span>
-      <h4>Relay</h4>
-      <div class="domain"><a href="https://www.relaymessaging.net" target="_blank" rel="noopener">www.relaymessaging.net</a></div>
-      <p>Cross-platform end-to-end encrypted messaging and calling — chats, status, groups, meetings, private calls and in-chat mobile money across East Africa. Phone, desktop and web clients.</p>
-      <div class="stack-line">React Native · E2E encryption · pawaPay · Railway</div>
-    </div>
-    <div class="portfolio-card">
-      <span class="sector-label">MOBILITY</span>
-      <h4>Kwema Ride Kenya, Uganda &amp; Rwanda</h4>
-      <p>The Kwema Ride platform rolled out country by country — each market with its own brand, deployment, local vehicle types and local mobile money.</p>
-      <div class="stack-line">One codebase · per-country deployments</div>
-    </div>
-    <div class="portfolio-card">
-      <span class="sector-label">AUTOMOTIVE — MARKETPLACE</span>
-      <h4>MagariSOKO Tanzania</h4>
-      <p>Multi-vendor automotive marketplace for Tanzania — cars, spare parts and auto services from private sellers, dealers, importers and service providers.</p>
-      <div class="stack-line">Free listings · boosts · dealer subscriptions</div>
-    </div>
-    <div class="portfolio-card">
-      <span class="sector-label">AUTOMOTIVE — MARKETPLACE</span>
-      <h4>CarMarket Kenya</h4>
-      <p>The Kenyan automotive marketplace — its own product, deployment and visual identity, built for buyers, sellers and dealers in Kenya.</p>
-      <div class="stack-line">Per-listing fees · dealer subscriptions</div>
-    </div>
-    <div class="portfolio-card">
-      <span class="sector-label">LOGISTICS — FLEET</span>
-      <h4>Jatelo Fleet Solutions</h4>
-      <p>Multi-tenant fleet management SaaS for Kenya, Tanzania, Uganda and Rwanda — live GPS tracking, maintenance, fuel, drivers, routing, geofencing and analytics.</p>
-      <div class="stack-line">Node.js · Socket.IO · PostgreSQL/PostGIS · Redis · M-Pesa</div>
-    </div>
-    <div class="portfolio-card">
-      <span class="sector-label">TELECOMS</span>
-      <h4>Jatelo Connect</h4>
-      <p>East African connectivity platform — Starlink-backed hotspot internet with partner-operated sites, plus traveller eSIMs with unlimited data.</p>
-      <div class="stack-line">ISP hotspot management · eSIM marketplace</div>
-    </div>
-    <div class="portfolio-card">
       <span class="sector-label">PROPERTY — RENTALS</span>
       <h4>NyumbaDar</h4>
       <p>Residential rentals and leasing for Dar es Salaam — a landlord portal for listings and pricing in TZS or USD, and tenant search with filters and viewing bookings.</p>
@@ -1062,65 +1057,6 @@ footer h2 .gold{color:var(--gold);font-style:italic;}
 
 <div class="divider"></div>
 
-<section id="vacancies" class="section band">
-  <div class="section-eyebrow">VACANCIES</div>
-  <h2 class="section-title reveal">Join Jatelo Technologies</h2>
-  <div class="reveal">
-    <div class="job-post">
-      <h3>We're Hiring: Sales &amp; Marketing Executive</h3>
-      <div class="job-meta">
-        📍 Location: East Africa (open to candidates across the region)<br>
-        🕐 Type: Full-time<br>
-        💼 Experience: Open to all levels — full training provided
-      </div>
-
-      <h4>About Us</h4>
-      <p>Jatelo Technologies Limited is a fast-growing software company building a diverse portfolio of digital platforms across multiple sectors — from travel and hospitality to automotive diagnostics, real estate, transport, and social platforms. We design, build, and deploy web and mobile solutions that solve real problems for businesses and individuals across East Africa.</p>
-
-      <h4>The Role</h4>
-      <p>We're looking for a driven, personable Sales &amp; Marketing Executive to help us grow our client base and promote our suite of digital products and services. You'll be the face of Jatelo Technologies to prospective clients — identifying opportunities, building relationships, and helping businesses understand how our platforms can support their growth.</p>
-
-      <h4>What You'll Do</h4>
-      <ul>
-        <li>Identify and reach out to potential clients and business partners across East Africa</li>
-        <li>Promote and pitch Jatelo Technologies' products and custom software solutions</li>
-        <li>Build and maintain strong relationships with new and existing clients</li>
-        <li>Represent the company at meetings, events, and on digital/social channels</li>
-        <li>Develop and execute marketing campaigns (social media, digital, and on-the-ground)</li>
-        <li>Track leads, follow up on inquiries, and help convert prospects into clients</li>
-        <li>Gather market feedback to help shape our products and offerings</li>
-        <li>Collaborate with the technical team to align sales pitches with product capabilities</li>
-      </ul>
-
-      <h4>What We're Looking For</h4>
-      <ul>
-        <li>Excellent communication and interpersonal skills</li>
-        <li>A confident, self-motivated go-getter attitude</li>
-        <li>Interest in technology, software, and digital products (prior tech sales experience is a plus, not required)</li>
-        <li>Comfortable using social media and digital tools for outreach and marketing</li>
-        <li>Ability to work independently and manage your own pipeline</li>
-        <li>Fluent in English; knowledge of Swahili or other regional languages is an advantage</li>
-        <li>Any level of experience welcome — we're willing to train the right candidate</li>
-      </ul>
-
-      <h4>What We Offer</h4>
-      <ul>
-        <li>Competitive salary</li>
-        <li>Opportunity to grow with an expanding tech company across multiple sectors</li>
-        <li>Hands-on training and mentorship</li>
-        <li>A dynamic, entrepreneurial work environment</li>
-        <li>Room to grow into a leadership role as the company scales</li>
-      </ul>
-
-      <div class="job-apply">
-        <div class="job-apply-line"><strong>How to Apply:</strong> Send your CV and a short note on why you'd be a great fit, with the subject line "Sales &amp; Marketing Executive Application."</div>
-        <div class="job-apply-line">📧 <a href="mailto:hr@jatelo-techs.com?subject=Sales%20%26%20Marketing%20Executive%20Application">hr@jatelo-techs.com</a></div>
-        <div class="job-apply-line">📱 Call/WhatsApp: <a href="https://wa.me/254724090067" target="_blank" rel="noopener">+254 724 09 00 67</a></div>
-        <div class="job-apply-line">🌐 <a href="https://www.jatelo-techs.com" target="_blank" rel="noopener">www.jatelo-techs.com</a></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 </main>
 
