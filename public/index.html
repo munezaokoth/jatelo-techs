@@ -593,6 +593,15 @@ nav{position:sticky;}
 .faq-icon{font-family:var(--mono);color:var(--gold-bright);font-size:20px;transition:transform .3s ease;flex-shrink:0;}
 .faq-item[open] .faq-icon{transform:rotate(45deg);}
 .faq-item p{padding:0 24px 22px;color:var(--muted);font-size:15px;line-height:1.75;max-width:760px;}
+
+/* ===== Mobile: chip clearly visible behind the hero ===== */
+@media (max-width:900px){
+  .cyber-bg{width:100%!important;height:100%;right:0;left:0;opacity:.95!important;}
+  .cyber-bg svg{top:52%;right:auto;left:50%;width:min(150vw,760px);transform:translate(-50%,-50%)!important;
+    filter:drop-shadow(0 0 18px rgba(111,220,255,.25));}
+  .hero h1 .h-line > span,.hero .eyebrow-pill{text-shadow:0 2px 14px rgba(6,12,24,.95),0 0 3px rgba(6,12,24,.95);}
+  .hero h1 .gold{text-shadow:none;filter:drop-shadow(0 2px 8px rgba(6,12,24,.9));}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -2441,6 +2450,14 @@ if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { const hs = 
   if (reduce) { draw(0); return; }
   document.addEventListener("visibilitychange", () => { running = !document.hidden; if (running) requestAnimationFrame(step); });
   requestAnimationFrame(step);
+})();
+
+// Mobile: crop the hero chip SVG to the chip itself so it shows large and centred
+(() => {
+  const svg = document.querySelector(".cyber-bg svg"); if (!svg) return;
+  const full = svg.getAttribute("viewBox"), mq = matchMedia("(max-width:900px)");
+  const apply = () => svg.setAttribute("viewBox", mq.matches ? "395 40 450 340" : full);
+  apply(); mq.addEventListener("change", apply);
 })();
 </script>
 
