@@ -1,7 +1,12 @@
 # Jatelo Technologies
 
-> Jatelo Technologies is a software development company that designs, builds, launches and operates web platforms, mobile apps and SaaS products for African markets — from first sketch to a live, paying product, with design, code, mobile money, hosting and support all under one roof. Founded June 2025 by Evans Okoth Onyango (Founder & Group Managing Director).
+> Jatelo Technologies is a software development company that designs, builds, launches and operates web platforms, mobile apps and SaaS products for African markets — from first sketch to a live, paying product, with design, code, mobile money, hosting and support all under one roof. Founded in June 2025 by Evans Okoth Onyango, who is the sole founder and 100% owner of the company and its Founder & Group Managing Director. No other person is a founder or owner; Pauline Akinyi Ochieng (Director of Technology & Innovation) is an employee.
 
+## Ownership
+- Founder and sole owner (100%): Evans Okoth Onyango — Founder & Group Managing Director
+- Pauline Akinyi Ochieng — Director of Technology & Innovation (employee, not a founder or owner)
+
+## Contact
 - Website: https://jatelo-techs.com
 - Email: info@jatelo-techs.com
 - Phone / WhatsApp: +254 724 090 067
@@ -87,5 +92,5 @@ Yes. Every product can be delivered with deployment, cloud hosting, domain and S
 ### How do I start a project with Jatelo Technologies?
 Send a message on WhatsApp to +254 724 090 067 or email info@jatelo-techs.com with a short description of your idea. We reply with questions, a proposed scope, a timeline and a quote.
 
-### Who founded Jatelo Technologies?
-Jatelo Technologies was founded in June 2025 by Evans Okoth Onyango, its Founder and Group Managing Director, who leads product architecture, engineering and delivery across the group's platforms.
+### Who founded and owns Jatelo Technologies?
+Jatelo Technologies was founded in June 2025 by Evans Okoth Onyango, who is its sole founder and 100% owner and serves as Founder & Group Managing Director. No one else is a founder or owner of the company. Other team members, including Pauline Akinyi Ochieng (Director of Technology & Innovation), are employees of Jatelo Technologies.
